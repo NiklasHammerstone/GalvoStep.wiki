@@ -4,7 +4,7 @@ For now, this will be the place, where the supported GCode commands and their sy
 As soon as this project is out of the prototype phase, this may contain build instructions and part lists.
 
 ## Supported G-Code Commands
-The supported commands are usually interchangable with the commands used by the [Marlin firmware](https://marlinfw.org/docs/gcode/G000-G001.html) (without the 3D-Printer-specific bits). The commands are case-sensitive! If the firmware comes across an unknown line, it will just skip it.
+The supported commands are usually interchangable with the commands used by the [Marlin firmware](https://marlinfw.org/docs/gcode/G000-G001.html) (without the 3D-Printer-specific bits). The commands are case-sensitive! If the firmware comes across an unknown line, it will just skip it. All the units are in mm.
 
 ### G0 / G1 - Linear move
 Syntax: "G[0/1] X[position] Y[position] F[feedrate in mm/s]"
