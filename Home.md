@@ -7,7 +7,7 @@ As soon as this project is out of the prototype phase, this may contain build in
 The supported commands are usually interchangable with the commands used by the [Marlin firmware](https://marlinfw.org/docs/gcode/G000-G001.html) (without the 3D-Printer-specific bits). The commands are case-sensitive! If the firmware comes across an unknown line, it will just skip it. All the units are in mm.
 
 ### G0 / G1 - Linear move
-Syntax: "G[0/1] X[position] Y[position] F[feedrate in mm/s]"
+Syntax: "G[0/1] X[position] Y[position] F[feedrate in step/s]"
 
 Linear move from the current position to the specified position.
 It is valid to ignore F and/or one of the coordinates. 
@@ -47,12 +47,12 @@ Syntax: "M5"
 Switches the laser off
 
 ### M201 - Set max acceleration
-Syntax: "M201 X[accel in m/s²] Y[accel in m/s²]"
+Syntax: "M201 X[accel in step/s²] Y[accel in step/s²]"
 
 Both X and Y must be given.
 
 ### M201 - Set max feedrate
-Syntax: "M203 X[speed in m/s] Y[speed in m/s]"
+Syntax: "M203 X[speed in step/s] Y[speed in step/s]"
 
 Both X and Y must be given.
 
