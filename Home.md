@@ -46,6 +46,11 @@ Syntax: "M5"
 
 Switches the laser off
 
+### M6 - Pulse Laser
+Syntax : "M6"
+
+Pulses laser for amount of milliseconds speficied in firmware
+
 ### M201 - Set max acceleration
 Syntax: "M201 X[accel in step/s²] Y[accel in step/s²]"
 
